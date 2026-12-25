@@ -78,11 +78,11 @@ export const personal = {
             "My identity is rooted in Christ. My work is guided by purpose. My journey is shaped by faith.",
     },
 
-    email: "",
-    github: "",
+    email: "kenfelongco08@gmail.com",
+    github: "https://github.com/Overcome-Win",
     linkedin: "",
-    facebook: "",
+    facebook: "https://www.facebook.com/ken.felongco.5/",
 
     profileImage: "/images/profile.jpg",
-    resume: "",
+    resume: "/documents/Ken-Felongco-Resume.pdf",
 };
