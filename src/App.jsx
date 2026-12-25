@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 
 import Hero from "./sections/Hero";
 import About from "./sections/About";
+import Skills from "./sections/Skills";
 import Faith from "./sections/Faith";
 
 import useTheme from "./hooks/useTheme";
@@ -82,10 +83,7 @@ function App() {
           <About />
 
           {/* Phase 6 — Skills */}
-          <ComingSoon
-            id="skills"
-            title="My Skills"
-          />
+          <Skills />
 
           {/* Phase 7 — Projects */}
           <ComingSoon
