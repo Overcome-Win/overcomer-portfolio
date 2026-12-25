@@ -91,3 +91,63 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* =========================================
+   PHASE 7 - PROJECT DETAILS MODAL
+========================================= */
+
+.project-dialog {
+  max-height: 85dvh;
+  overscroll-behavior: contain;
+}
+
+.project-dialog::backdrop {
+  background-color: rgb(2 6 23 / 70%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.project-dialog[open]::backdrop {
+  animation: project-backdrop-in 0.25s ease-out;
+}
+
+@keyframes project-backdrop-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.project-dialog>div {
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #64748b transparent;
+}
+
+.project-dialog::-webkit-scrollbar,
+.project-dialog>div::-webkit-scrollbar {
+  width: 6px;
+}
+
+.project-dialog::-webkit-scrollbar-thumb,
+.project-dialog>div::-webkit-scrollbar-thumb {
+  background-color: #64748b;
+  border-radius: 10px;
+}
+
+.project-dialog::-webkit-scrollbar-track,
+.project-dialog>div::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-dialog[open]::backdrop {
+    animation: none;
+  }
+}

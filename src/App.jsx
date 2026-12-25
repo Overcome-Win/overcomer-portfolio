@@ -5,56 +5,11 @@ import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
+import Projects from "./sections/Projects";
 import Faith from "./sections/Faith";
 
 import useTheme from "./hooks/useTheme";
 import { personal } from "./data/personal";
-
-function ComingSoon({ id, title, alternate = false }) {
-  return (
-    <section
-      id={id}
-      className={`
-        flex min-h-[50vh]
-        items-center justify-center
-        px-6 py-24
-        ${alternate
-          ? "bg-white dark:bg-slate-900"
-          : "bg-light dark:bg-dark"
-        }
-      `}
-    >
-      <div className="text-center">
-        <p
-          className="
-            mb-3 text-xs font-semibold
-            uppercase tracking-[0.3em]
-            text-primary dark:text-accent
-          "
-        >
-          Coming Soon
-        </p>
-
-        <h2
-          className="
-            text-3xl font-bold
-            text-slate-900
-            sm:text-4xl dark:text-white
-          "
-        >
-          {title}
-        </h2>
-
-        <div
-          className="
-            mx-auto mt-5 h-1 w-12
-            rounded-full bg-primary
-          "
-        />
-      </div>
-    </section>
-  );
-}
 
 function App() {
   const { theme, toggleTheme } = useTheme();
@@ -86,21 +41,50 @@ function App() {
           <Skills />
 
           {/* Phase 7 — Projects */}
-          <ComingSoon
-            id="projects"
-            title="My Projects"
-            alternate
-          />
+          <Projects />
 
           {/* Phase 5 — Faith */}
           <Faith />
 
-          {/* Phase 8 — Contact */}
-          <ComingSoon
+          {/* Phase 8 — Temporary Contact Section */}
+          <section
             id="contact"
-            title="Get In Touch"
-            alternate
-          />
+            className="
+              flex min-h-[50vh]
+              items-center justify-center
+              bg-white px-6 py-24
+              dark:bg-slate-900
+            "
+          >
+            <div className="text-center">
+              <p
+                className="
+                  mb-3 text-xs font-semibold
+                  uppercase tracking-[0.3em]
+                  text-primary dark:text-accent
+                "
+              >
+                Coming Soon
+              </p>
+
+              <h2
+                className="
+                  text-3xl font-bold
+                  text-slate-900
+                  sm:text-4xl dark:text-white
+                "
+              >
+                Get In Touch
+              </h2>
+
+              <div
+                className="
+                  mx-auto mt-5 h-1 w-12
+                  rounded-full bg-primary
+                "
+              />
+            </div>
+          </section>
         </main>
 
         {/* Temporary Footer */}
