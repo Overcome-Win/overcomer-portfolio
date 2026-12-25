@@ -84,5 +84,5 @@ export const personal = {
     facebook: "https://www.facebook.com/ken.felongco.5/",
 
     profileImage: "/images/profile.jpg",
-    resume: "/documents/Ken-Felongco-Resume.pdf",
+    resume: "/documents/resume.pdf",
 };
