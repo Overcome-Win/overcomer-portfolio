@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import { Server } from "lucide-react";
 import {
     motion,
     AnimatePresence,
@@ -26,6 +26,7 @@ const categoryIcons = {
     frontend: CodeXml,
     tools: Wrench,
     learning: BookOpen,
+    backend: Server,
 };
 
 export default function Skills() {

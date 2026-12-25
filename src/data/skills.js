@@ -1,3 +1,5 @@
+import { FaNodeJs } from "react-icons/fa";
+
 import {
     FaHtml5,
     FaCss3Alt,
@@ -31,6 +33,10 @@ export const skillCategories = [
     {
         id: "learning",
         label: "Currently Learning",
+    },
+    {
+        id: "backend",
+        label: "Backend",
     },
 ];
 
@@ -159,5 +165,17 @@ export const skills = [
         description:
             "Exploring programming concepts and application development with Dart.",
         learning: true,
+    },
+
+    {
+        id: "nodejs",
+        name: "Node.js",
+        category: "backend",
+        type: "JavaScript Runtime",
+        icon: FaNodeJs,
+        color: "#339933",
+        description:
+            "Building server-side applications using JavaScript.",
+        learning: false,
     },
 ];
