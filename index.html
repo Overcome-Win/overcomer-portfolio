@@ -4,18 +4,43 @@
 <head>
   <meta charset="UTF-8" />
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>
+    Ken Felongco | Software Developer · Overcomer
+  </title>
 
   <meta name="description"
-    content="Ken Felongco | Overcomer — Software Developer. Building with purpose, coding with passion, and overcoming through faith." />
+    content="Explore Ken Felongco’s React projects, technical skills and Christian faith. View his résumé or get in touch." />
 
-  <meta name="theme-color" content="#2563eb" />
+  <meta name="theme-color" content="#080f20" />
 
-  <title>Ken Felongco | Overcomer</title>
+  <link rel="icon" href="/kf.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+
+  <meta property="og:title" content="Ken Felongco | Software Developer" />
+
+  <meta property="og:description" content="Overcomer — projects, skills and résumé by Ken Felongco." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    document.documentElement.classList.toggle(
+      "dark",
+      localStorage.getItem("theme") !== "light"
+    );
+  </script>
 </head>
 
 <body>
+  <a href="#about"
+    class="sr-only focus:not-sr-only focus:fixed focus:z-[60] focus:bg-primary focus:p-3 focus:text-white">
+    Skip introduction
+  </a>
+
   <div id="root"></div>
+
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

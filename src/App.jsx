@@ -1,17 +1,18 @@
 import { MotionConfig } from "motion/react";
 
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
 import Faith from "./sections/Faith";
+import Contact from "./sections/Contact";
 
 import useTheme from "./hooks/useTheme";
-import { personal } from "./data/personal";
 
-function App() {
+export default function App() {
   const { theme, toggleTheme } = useTheme();
 
   return (
@@ -20,96 +21,30 @@ function App() {
         className="
           min-h-screen bg-light
           text-slate-900
-          transition-colors duration-300
           dark:bg-dark dark:text-white
         "
       >
-        {/* Navigation */}
         <Navbar
           theme={theme}
           toggleTheme={toggleTheme}
         />
 
         <main>
-          {/* Phase 4 — Hero */}
           <Hero theme={theme} />
 
-          {/* Phase 5 — About */}
           <About />
 
-          {/* Phase 6 — Skills */}
           <Skills />
 
-          {/* Phase 7 — Projects */}
           <Projects />
 
-          {/* Phase 5 — Faith */}
           <Faith />
 
-          {/* Phase 8 — Temporary Contact Section */}
-          <section
-            id="contact"
-            className="
-              flex min-h-[50vh]
-              items-center justify-center
-              bg-white px-6 py-24
-              dark:bg-slate-900
-            "
-          >
-            <div className="text-center">
-              <p
-                className="
-                  mb-3 text-xs font-semibold
-                  uppercase tracking-[0.3em]
-                  text-primary dark:text-accent
-                "
-              >
-                Coming Soon
-              </p>
-
-              <h2
-                className="
-                  text-3xl font-bold
-                  text-slate-900
-                  sm:text-4xl dark:text-white
-                "
-              >
-                Get In Touch
-              </h2>
-
-              <div
-                className="
-                  mx-auto mt-5 h-1 w-12
-                  rounded-full bg-primary
-                "
-              />
-            </div>
-          </section>
+          <Contact />
         </main>
 
-        {/* Temporary Footer */}
-        <footer
-          className="
-            border-t border-slate-200
-            bg-light px-6 py-8
-            text-center text-sm
-            text-slate-500
-            dark:border-slate-800
-            dark:bg-dark dark:text-slate-400
-          "
-        >
-          <p>
-            &copy; {new Date().getFullYear()}{" "}
-            {personal.name}. All rights reserved.
-          </p>
-
-          <p className="mt-2">
-            Built with purpose. Overcoming through faith.
-          </p>
-        </footer>
+        <Footer />
       </div>
     </MotionConfig>
   );
 }
-
-export default App;
